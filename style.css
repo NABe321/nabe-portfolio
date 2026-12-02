@@ -65,3 +65,9 @@ h1 em{font-weight:700}
 .service-examples{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
 .service-examples li{border:1px solid var(--line);padding:5px 10px;color:#d0cfd9;font-size:13px}
 @media(max-width:700px){.portfolio-work+.portfolio-work{margin-top:52px}.portfolio-info{flex-wrap:wrap}.portfolio-info p{font-size:14px}.hero-description{font-size:14px}.service-examples li{font-size:12px}}
+
+/* Original character */
+.hero-character{display:block;width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.hero-art:before{z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(9,9,12,.38),transparent 24%,transparent 72%,rgba(9,9,12,.7));mix-blend-mode:normal}
+.hero-art .art-label,.hero-art .art-caption,.hero-art .scroll-note{z-index:2}
+.character-sheet img{display:block;width:100%;height:auto}
