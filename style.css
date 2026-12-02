@@ -49,3 +49,19 @@ h1 em{font-weight:700}
 .portfolio-info a{color:var(--paper);font-size:14px;text-decoration:none}
 .portfolio-info a:hover,.portfolio-info a span{color:var(--lime)}
 @media(max-width:700px){.main-nav{gap:12px;font-size:12px}.portfolio-info h3{font-size:16px}.portfolio-info a{font-size:13px}}
+
+/* Portfolio and service additions */
+.hero-description{max-width:490px;color:#d0cfd9;font-size:15px;line-height:1.9;margin-bottom:28px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+.portfolio-work+.portfolio-work{margin-top:72px}
+.portfolio-info{align-items:flex-start}
+.portfolio-info>div{min-width:0}
+.portfolio-info h3{margin:0 0 8px}
+.portfolio-info p{color:#d0cfd9;font-size:15px;line-height:1.9;margin:0 0 10px}
+.portfolio-info .work-category{color:var(--violet);font-size:12px;letter-spacing:.04em;margin-bottom:8px}
+.portfolio-info .work-credits{font-size:13px;color:var(--muted);margin-top:18px}
+.portfolio-info a{white-space:nowrap;padding-top:4px}
+.video-placeholder{display:grid;place-items:center;border:1px solid var(--line);background:radial-gradient(circle at 50% 45%,#26243a,#111119 75%);color:var(--muted);font-size:14px;letter-spacing:.08em}
+.service-examples{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.service-examples li{border:1px solid var(--line);padding:5px 10px;color:#d0cfd9;font-size:13px}
+@media(max-width:700px){.portfolio-work+.portfolio-work{margin-top:52px}.portfolio-info{flex-wrap:wrap}.portfolio-info p{font-size:14px}.hero-description{font-size:14px}.service-examples li{font-size:12px}}
